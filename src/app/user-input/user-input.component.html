@@ -1,0 +1,24 @@
+<form [formGroup]="inputForm" (submit)="calculateInvestmentResults()">
+    <div class="mb-3 input-group">
+        <p>
+            <label for="initial_investment" class="form-label">Initial Investment</label>
+            <input type="number" class="form-control" id="initial_investment" name="initial_investment" formControlName="initialInvestment">
+        </p>
+        <p>
+            <label for="annual_investment" class="form-label">Annual Investment</label>
+            <input type="number" class="form-control" id="annual_investment" name="annual_investment" formControlName="annualInvestment">
+        </p>
+    </div>
+    <div class="mb-3 input-group">
+        <p>
+            <label for="expected_return" class="form-label">Expected Return</label>
+            <input type="number" class="form-control" id="expected_return" name="expected_return" formControlName="expectedReturn">
+        </p>
+        <p>
+            <label for="duration" class="form-label">Duration</label>
+            <input type="number" class="form-control" id="duration" name="duration" formControlName="duration">
+        </p>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Calculate</button>
+</form>
